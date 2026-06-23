@@ -1,0 +1,20 @@
+# SECRETS — never commit
+schwab_tokens.json
+telegram_state.json
+Investment API Keys.txt
+.env
+
+# Generated data, journals & logs (large / personal / reproducible)
+*.csv
+*_log.txt
+*.pkl
+gex_snapshots/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Claude Code tooling
+.claude/

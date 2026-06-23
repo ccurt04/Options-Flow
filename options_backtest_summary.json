@@ -1,0 +1,19 @@
+{
+  "base": {
+    "trades": 840,
+    "win_rate": 0.2583,
+    "expectancy_R": -0.157,
+    "avg_win_R": 0.773,
+    "avg_loss_R": -0.481,
+    "total_R": -131.9,
+    "equity_x": 0.017,
+    "max_dd": -0.9842,
+    "exit_reasons": {
+      "stop": 250,
+      "underlying_stop": 364,
+      "target": 197,
+      "dte_exit": 26,
+      "data_end": 3
+    }
+  }
+}
